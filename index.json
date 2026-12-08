@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T19:50Z",
+  "updated": "2026-12-08T18:40Z",
   "estilos": [
     {
       "id": "modo-torneo",
@@ -9,7 +9,7 @@
       "author": "Equipo Quantum",
       "shell": "caelestial",
       "accent": "#FF2D55",
-      "likes": 3,
+      "likes": 4,
       "issue": 4,
       "added": "2026-11-19",
       "estilo": "estilos/modo-torneo/estilo.json",
